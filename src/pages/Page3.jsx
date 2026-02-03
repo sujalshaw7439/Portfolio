@@ -45,10 +45,10 @@ const Page3 = () => {
 
         <div className="space-y-2 text-lg">
           <p>
-            <span className="font-semibold">Phone:</span> +91 9907196257
+            <span className="font-semibold">Phone:</span> +91 7439609318
           </p>
           <p>
-            <span className="font-semibold">Email:</span> masterankit26@gmail.com
+            <span className="font-semibold">Email:</span> sujalshaw200401@gmail.com
           </p>
           <p>
             <span className="font-semibold">
@@ -65,7 +65,7 @@ const Page3 = () => {
           <p>
             <span className="font-semibold">
               <a
-                href="https://www.linkedin.com/in/masterankit"
+                href="https://www.linkedin.com/in/sujal-shaw-48440b320"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-blue-600 underline hover:text-blue-800 transition duration-300"
@@ -77,7 +77,7 @@ const Page3 = () => {
           <p>
             <span className="font-semibold">
               <a
-                href="/Ankit.pdf"
+                href="/SUJALSHAW.pdf"
                 download
                 className="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition"
               >
@@ -92,18 +92,46 @@ const Page3 = () => {
         <div className="space-y-2 text-lg">
           <h3 className="text-xl font-bold">Education:</h3>
           <p>
-            Kalyani Government Engineering College <br />
-            B.Tech in Information Technology <br />
-            Batch: 2023 - 2027
+           JIS College of Engineering<br />
+           B. Tech in Computer Science & Engineering <br />
+            Batch: 2022 - 2026 <br />
+            CGPA: 7.6/10 <br />
           </p>
         </div>
 
         <div className="space-y-2 text-lg">
-          <h3 className="text-xl font-bold">Technologies I Use:</h3>
+          <h3 className="text-xl font-bold">Skills :</h3>
           <p>
-            JavaScript, React.js, Node.js, Express.js, MongoDB, Tailwind CSS, GSAP,
-            HTML, CSS, Git, GitHub, Excel, PowerPoint, Word, Python, C++, MySQL, Java
+         •	Programming Languages: Java, Python, C <br />
+         •	Data & BI Tools: Power BI  <br />
+         •	Frontend: HTML, CSS, Tailwind CSS, JavaScript  <br />
+         •	Database: SQL  <br />
+         •	Tools: Git, VS Code, Canva <br />
+
           </p>
+          
+        </div>
+        
+        <div className="space-y-2 text-lg">
+          <h3 className="text-xl font-bold">Projects :</h3>
+          <p>
+          •	Personal Portfolio Website – Designed and developed by React.JS & Tailwind CSS<br />
+          •	Food Recipe Finder Website – Built a JavaScript-based web application to fetch and display recipes. <br />
+          •	Power BI Dashboard – Created interactive dashboards using Power BI to analyze and visualize datasets.  <br />
+
+          </p>
+          
+        </div>
+        <div className="space-y-2 text-lg">
+          <h3 className="text-xl font-bold">Certificate :</h3>
+          <p>
+         •	OOP Using C++ – University of Illinois (Coursera)<br />
+         •	Full Stack Web Development – JIS College of Engineering  <br />
+         •	Java Certification – HackerRank<br />
+        
+
+          </p>
+          
         </div>
       </div>
     </div>

@@ -39,8 +39,8 @@ const Page1 = () => {
   }, []);
 
   return (
-    <div ref={containerRef} className='h-screen bg-red-200 p-7'>
-      <div className="relative h-full w-full shadow-xl shadow-gray-600 bg-[url('/images/p2.jpg')] rounded-3xl bg-cover bg-center bg-no-repeat">
+    <div ref={containerRef} className='h-screen bg-grey p-7'>
+      <div className="relative h-full w-full shadow-xl shadow-gray-600 bg-[url('/images/s1.jpeg')] rounded-3xl bg-cover bg-center bg-no-repeat">
 
 
         {/* Tilted Text */}
