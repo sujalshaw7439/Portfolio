@@ -53,7 +53,7 @@ const Page3 = () => {
           <p>
             <span className="font-semibold">
               <a
-                href="https://github.com/masterankit26"
+                href="https://github.com/sujalshaw7439"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-blue-600 underline hover:text-blue-800 transition duration-300"
